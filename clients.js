@@ -1,0 +1,13 @@
+const client1 = { prenom: "Léa", adresse: { ville: "Lyon" }, pointsFidelite: 120 };
+const client2 = { prenom: "Sam", pointsFidelite: 0 };
+const client3 = null;
+console.log(client1.prenom);
+console.log(client1.adresse.ville);
+console.log(client3?.prenom || "Invité");
+console.log(client3?.pointsFidelite || "0" );
+console.log(client2?.adresse?.ville || "inconnue" );
+console.log(`Bonjour ${client1?.prenom || "Invité"}. ville : ${client1?.adresse?.ville || "inconnue"} . points : ${client1?.pointsFidelite || 0}`);
+console.log(`Bonjour ${client2?.prenom || "Invité"}. ville : ${client2?.adresse?.ville || "inconnue"} . points : ${client2?.pointsFidelite || 0}`);
+console.log(`Bonjour ${client3?.prenom || "Invité"}. ville : ${client3?.adresse?.ville || "inconnue"} . points : ${client3?.pointsFidelite || 0}`);
+console.log(`Points : ${client2?.pointsFidelite || "aucun"}`);
+console.log(`Points : ${client2?.pointsFidelite ?? "aucun"}`);
